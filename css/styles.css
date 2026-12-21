@@ -19,6 +19,7 @@
   --ink-dark: #3a1919;
 
   --font-script: "Great Vibes", cursive;
+  --font-name-script: "Pinyon Script", "Great Vibes", cursive;
   --font-serif: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-arabic: "Amiri", Georgia, serif;
@@ -75,11 +76,25 @@ a {
   line-height: 1.15;
 }
 
+.envelope-names,
+.hero-name,
+.section-script-names,
+.details-names,
+.footer-names {
+  font-family: var(--font-name-script);
+}
+
 .name-cap {
-  font-size: 1.28em;
-  line-height: 0.85;
-  -webkit-text-stroke: 0.35px currentColor;
+  font-size: 1.16em;
+  line-height: 0.9;
+  -webkit-text-stroke: 0.3px currentColor;
   letter-spacing: 0.01em;
+}
+
+.photo-names .name-cap {
+  font-size: 1.18em;
+  font-weight: 600;
+  -webkit-text-stroke: 0;
 }
 
 .eyebrow-gold {
