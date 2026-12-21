@@ -75,6 +75,13 @@ a {
   line-height: 1.15;
 }
 
+.name-cap {
+  font-size: 1.28em;
+  line-height: 0.85;
+  -webkit-text-stroke: 0.35px currentColor;
+  letter-spacing: 0.01em;
+}
+
 .eyebrow-gold {
   font-family: var(--font-sans);
   font-size: 0.6875rem;
@@ -714,10 +721,11 @@ a {
 
 .arabic-ayah {
   font-family: var(--font-arabic);
-  font-size: clamp(1.06rem, 1.72vw, 1.34rem);
-  line-height: 2;
+  font-size: clamp(0.62rem, 1.38vw, 1.16rem);
+  line-height: 1.9;
   color: #f6e7cb;
-  text-align: right;
+  text-align: left;
+  white-space: nowrap;
   margin-bottom: 18px;
 }
 
@@ -1408,6 +1416,10 @@ a {
   .bride-groom-section {
     grid-template-columns: 1fr;
     min-height: auto;
+  }
+
+  .arabic-ayah {
+    font-size: clamp(0.56rem, 2.55vw, 1.12rem);
   }
 
   .couple-photo-frame {
