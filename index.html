@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salim Ali &amp; Mirfa — Wedding Invitation</title>
+  <meta name="description" content="Wedding Invitation of Salim Ali &amp; Mirfa — Tuesday, 29 December 2026 at Hayath Auditorium, Cherumukk, Malappuram, Kerala." />
+
+  <!-- Favicon matching S | M royal monogram -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23430e19' stroke='%23d8b878' stroke-width='2'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Georgia,serif' font-size='19' fill='%23f2dfb6' letter-spacing='1'%3ES%7CM%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="envelope-locked">
+
+  <!-- =========================================================
+       SCREEN 1: ROYAL WAX SEAL ENVELOPE OVERLAY
+       ========================================================= -->
+  <div id="envelope-overlay" class="envelope-overlay" aria-modal="true" role="dialog" aria-label="Wedding Invitation Envelope">
+    <canvas id="envelope-particles" class="particles-canvas" aria-hidden="true"></canvas>
+    <div class="envelope-vignette" aria-hidden="true"></div>
+
+    <div class="envelope-stage">
+      <header class="envelope-header">
+        <p class="eyebrow-gold">A ROYAL INVITATION</p>
+        <h1 class="script-title envelope-names">Salim Ali &amp; Mirfa</h1>
+      </header>
+
+      <div class="envelope-card-wrap">
+        <div class="envelope-card" id="envelope-card">
+          <img
+            src="assets/envelope.jpg"
+            alt="Embroidered Burgundy Wedding Envelope with Wax Seal"
+            class="envelope-img"
+          />
+
+          <!-- Interactive Wax Seal Hotspot -->
+          <button
+            type="button"
+            id="wax-seal-btn"
+            class="wax-seal-hotspot"
+            aria-label="Tap the wax seal to open wedding invitation"
+          >
+            <span class="seal-pulse seal-pulse-1" aria-hidden="true"></span>
+            <span class="seal-pulse seal-pulse-2" aria-hidden="true"></span>
+            <span class="seal-glint" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <footer class="envelope-footer">
+        <div class="tap-prompt">
+          <span class="tap-line"></span>
+          <span class="tap-text">TAP THE WAX SEAL TO OPEN</span>
+          <span class="tap-line"></span>
+        </div>
+        <button type="button" id="skip-envelope-btn" class="skip-link">
+          Skip to invitation
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN INVITATION PAGE
+       ========================================================= -->
+  <main id="invitation-main" class="invitation-main">
+
+    <!-- -------------------------------------------------------
+         SECTION 1: HERO ARCH INVITATION CARD
+         ------------------------------------------------------- -->
+    <section id="hero" class="hero-section dark-burgundy-bg">
+      <canvas class="section-particles" data-particles="gold" aria-hidden="true"></canvas>
+
+      <div class="hero-content">
+        <div class="hero-card">
+          <img
+            src="assets/hero-arch.jpg"
+            alt="Velvet Arch with Gold Bismillah Calligraphy"
+            class="hero-card-bg"
+          />
+
+          <div class="hero-card-overlay">
+            <p class="hero-blessing hero-stagger" style="--delay: 0.15s">
+              WITH THE BLESSINGS OF ALMIGHTY ALLAH
+            </p>
+
+            <!-- Wreath Monogram Crest -->
+            <div class="hero-crest hero-stagger" style="--delay: 0.3s" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="wreath-svg">
+                <g fill="none" stroke="#d8b878" stroke-width="1.2">
+                  <circle cx="60" cy="60" r="42" stroke-opacity="0.55" />
+                </g>
+                <!-- Left & right botanical leaf sprigs -->
+                <g fill="#d8b878">
+                  <circle cx="60" cy="14" r="2.2" />
+                  <circle cx="60" cy="106" r="2.2" />
+                  <ellipse cx="44" cy="18" rx="3.5" ry="1.8" transform="rotate(-25 44 18)" />
+                  <ellipse cx="31" cy="27" rx="3.5" ry="1.8" transform="rotate(-45 31 27)" />
+                  <ellipse cx="22" cy="40" rx="3.5" ry="1.8" transform="rotate(-65 22 40)" />
+                  <ellipse cx="18" cy="55" rx="3.5" ry="1.8" transform="rotate(-82 18 55)" />
+                  <ellipse cx="19" cy="70" rx="3.5" ry="1.8" transform="rotate(75 19 70)" />
+                  <ellipse cx="25" cy="84" rx="3.5" ry="1.8" transform="rotate(52 25 84)" />
+                  <ellipse cx="35" cy="96" rx="3.5" ry="1.8" transform="rotate(32 35 96)" />
+                  <ellipse cx="48" cy="103" rx="3.5" ry="1.8" transform="rotate(14 48 103)" />
+
+                  <ellipse cx="76" cy="18" rx="3.5" ry="1.8" transform="rotate(25 76 18)" />
+                  <ellipse cx="89" cy="27" rx="3.5" ry="1.8" transform="rotate(45 89 27)" />
+                  <ellipse cx="98" cy="40" rx="3.5" ry="1.8" transform="rotate(65 98 40)" />
+                  <ellipse cx="102" cy="55" rx="3.5" ry="1.8" transform="rotate(82 102 55)" />
+                  <ellipse cx="101" cy="70" rx="3.5" ry="1.8" transform="rotate(-75 101 70)" />
+                  <ellipse cx="95" cy="84" rx="3.5" ry="1.8" transform="rotate(-52 95 84)" />
+                  <ellipse cx="85" cy="96" rx="3.5" ry="1.8" transform="rotate(-32 85 96)" />
+                  <ellipse cx="72" cy="103" rx="3.5" ry="1.8" transform="rotate(-14 72 103)" />
+                </g>
+                <text x="60" y="65" text-anchor="middle" class="wreath-text">S | M</text>
+              </svg>
+            </div>
+
+            <div class="hero-couple-block hero-stagger" style="--delay: 0.48s">
+              <h2 class="script-title hero-name">Salim Ali</h2>
+              <span class="script-amp">&amp;</span>
+              <h2 class="script-title hero-name">Mirfa</h2>
+            </div>
+
+            <div class="gold-diamond-divider hero-stagger" style="--delay: 0.65s" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond"></span>
+              <span class="divider-line"></span>
+            </div>
+
+            <div class="hero-date-block hero-stagger" style="--delay: 0.8s">
+              <p class="hero-date">TUESDAY &middot; 29 DECEMBER 2026</p>
+              <p class="hero-time">11:00 AM</p>
+              <p class="hero-venue">Hayath Auditorium, Cherumukk</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#bride-groom" class="scroll-cue" aria-label="Scroll to explore">
+          <span class="scroll-cue-text">SCROLL TO EXPLORE</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SECTION 2: BRIDE & GROOM SPLIT SECTION
+         ------------------------------------------------------- -->
+    <section id="bride-groom" class="bride-groom-section">
+      <!-- Left: Couple Portrait with Subtle Damask Overlay -->
+      <div class="couple-visual-col">
+        <div class="couple-photo-frame">
+          <img
+            src="assets/couple.jpg"
+            alt="Salim Ali and Mirfa"
+            class="couple-photo"
+          />
+          <div class="couple-photo-overlay reveal-item">
+            <div class="photo-monogram">
+              <span>S</span>
+              <span class="sep">|</span>
+              <span>M</span>
+            </div>
+            <p class="photo-script">Two souls,<br />one destiny</p>
+            <div class="photo-line"></div>
+            <p class="photo-names">Salim Ali &amp; Mirfa</p>
+            <p class="photo-date">29 &middot; 12 &middot; 2026</p>
+            <p class="photo-place">HAYATH AUDITORIUM, CHERUMUKK</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Quranic Verse & Parents -->
+      <div class="couple-details-col dark-burgundy-panel">
+        <div class="couple-details-inner reveal-item">
+          <p class="eyebrow-gold">BRIDE &amp; GROOM</p>
+          <h2 class="script-title section-script-names">Salim Ali &amp; Mirfa</h2>
+
+          <div class="thin-gold-rule"></div>
+
+          <p class="arabic-ayah" dir="rtl" lang="ar">
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً<br />
+            وَرَحْمَةً
+          </p>
+
+          <blockquote class="ayah-translation">
+            “And of His signs is that He created for you from yourselves mates that you may
+            find tranquility in them; and He placed between you affection and mercy.”
+          </blockquote>
+
+          <p class="ayah-reference">SURAH AR-RUM &middot; 30:21</p>
+
+          <div class="thin-gold-rule"></div>
+
+          <div class="parents-grid">
+            <div class="parent-block">
+              <p class="parent-role">THE GROOM</p>
+              <h3 class="parent-person">SALIM ALI</h3>
+              <p class="parent-lineage">
+                Son of<br />
+                Mr. Saleem VP &amp;<br />
+                Mrs. Rahiyanath
+              </p>
+            </div>
+
+            <div class="parents-v-divider" aria-hidden="true"></div>
+
+            <div class="parent-block">
+              <p class="parent-role">THE BRIDE</p>
+              <h3 class="parent-person">MIRFA</h3>
+              <p class="parent-lineage">
+                Daughter of<br />
+                Mr. Rasheed Pathoor &amp;<br />
+                Mrs. Sameera
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SECTION 3: WEDDING DETAILS (CHANDELIER CARD)
+         ------------------------------------------------------- -->
+    <section id="wedding-details" class="details-section cream-bg">
+      <div class="details-card reveal-item">
+        <img
+          src="assets/wedding-details.jpg"
+          alt="Chandelier and Floral Wedding Details Card"
+          class="details-card-bg"
+        />
+        <!-- Subtle warm candlelight glow overlay -->
+        <div class="chandelier-glow" aria-hidden="true"></div>
+
+        <div class="details-card-overlay">
+          <div class="details-body">
+            <p class="details-eyebrow">WEDDING DETAILS</p>
+
+            <div class="bronze-diamond-divider" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond"></span>
+              <span class="divider-line"></span>
+            </div>
+
+            <h2 class="script-title details-names">Salim Ali &amp; Mirfa</h2>
+
+            <div class="bronze-diamond-divider" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond"></span>
+              <span class="divider-line"></span>
+            </div>
+
+            <p class="details-invite-copy">
+              REQUEST THE HONOUR OF YOUR PRESENCE<br />
+              AT THEIR WEDDING CEREMONY
+            </p>
+
+            <div class="date-time-strip">
+              <div class="strip-col">
+                <span class="strip-label">TUESDAY</span>
+                <span class="strip-value">29</span>
+              </div>
+              <div class="strip-divider" aria-hidden="true"></div>
+              <div class="strip-col">
+                <span class="strip-label">DECEMBER</span>
+                <span class="strip-value">2026</span>
+              </div>
+              <div class="strip-divider" aria-hidden="true"></div>
+              <div class="strip-col">
+                <span class="strip-label">TIME</span>
+                <span class="strip-time">11:00 AM<br />TO 3:00 PM</span>
+              </div>
+            </div>
+
+            <div class="bronze-diamond-divider" aria-hidden="true">
+              <span class="divider-line"></span>
+              <span class="divider-diamond"></span>
+              <span class="divider-line"></span>
+            </div>
+
+            <div class="details-venue-block">
+              <h3 class="details-venue-name">HAYATH AUDITORIUM</h3>
+              <p class="details-venue-sub">CHERUMUKK</p>
+            </div>
+
+            <p class="script-title details-inshallah">Insha’ Allah</p>
+            <p class="details-closing">LOOKING FORWARD TO CELEBRATING WITH YOU</p>
+          </div>
+
+          <div class="details-actions">
+            <button type="button" id="add-calendar-btn" class="btn-maroon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>ADD TO CALENDAR</span>
+            </button>
+
+            <a href="#venue" class="btn-frosted">VIEW VENUE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SECTION 4: LOCATION & DIRECTIONS
+         ------------------------------------------------------- -->
+    <section id="venue" class="venue-section cream-bg">
+      <div class="section-container">
+        <header class="section-header-light reveal-item">
+          <p class="eyebrow-bronze">WEDDING VENUE</p>
+          <h2 class="serif-section-title dark-ink">LOCATION &amp; DIRECTIONS</h2>
+          <div class="bronze-diamond-divider centered-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-diamond"></span>
+            <span class="divider-line"></span>
+          </div>
+        </header>
+
+        <div class="venue-grid reveal-item">
+          <!-- Left Maroon Card -->
+          <div class="venue-card">
+            <div class="venue-card-inner-frame">
+              <div class="venue-pin-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+
+              <p class="eyebrow-gold venue-card-eyebrow">WEDDING VENUE</p>
+              <h3 class="script-title venue-card-title">Hayath Auditorium</h3>
+              <p class="venue-card-city">Cherumukk, Malappuram, Kerala</p>
+
+              <div class="venue-date-pill">
+                <span>29 DECEMBER 2026</span>
+                <span class="pill-dot">&middot;</span>
+                <span>11:00 AM</span>
+              </div>
+
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Hayath+Auditorium,+2WCV%2B2GV,+Cherumukku,+Kerala+676306"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-gold-outline"
+              >
+                OPEN IN GOOGLE MAPS
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Embedded Google Map -->
+          <div class="venue-map-wrap">
+            <iframe
+              title="Hayath Auditorium Cherumukk Map"
+              src="https://maps.google.com/maps?q=Hayath+Auditorium+Cherumukku+Malappuram+Kerala+676306&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SECTION 5: LIVE COUNTDOWN
+         ------------------------------------------------------- -->
+    <section id="countdown" class="countdown-section dark-burgundy-bg">
+      <canvas class="section-particles" data-particles="gold" aria-hidden="true"></canvas>
+
+      <div class="countdown-outer-frame">
+        <div class="countdown-inner-frame">
+          <!-- Four Delicate Art-Deco Gold Corner Ornaments -->
+          <svg class="corner-ornament corner-tl" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path d="M6 72 C6 36 12 18 28 12 C18 24 14 40 14 64" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M72 6 C36 6 18 12 12 28 C24 18 40 14 64 14" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M10 10 C18 12 28 18 32 32 C18 28 12 18 10 10 Z" fill="#d8b878" fill-opacity="0.22" stroke="#d8b878" stroke-width="1.1" />
+            <path d="M10 10 L26 26" stroke="#d8b878" stroke-width="0.9" stroke-opacity="0.65" />
+          </svg>
+
+          <svg class="corner-ornament corner-tr" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path d="M6 72 C6 36 12 18 28 12 C18 24 14 40 14 64" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M72 6 C36 6 18 12 12 28 C24 18 40 14 64 14" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M10 10 C18 12 28 18 32 32 C18 28 12 18 10 10 Z" fill="#d8b878" fill-opacity="0.22" stroke="#d8b878" stroke-width="1.1" />
+            <path d="M10 10 L26 26" stroke="#d8b878" stroke-width="0.9" stroke-opacity="0.65" />
+          </svg>
+
+          <svg class="corner-ornament corner-bl" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path d="M6 72 C6 36 12 18 28 12 C18 24 14 40 14 64" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M72 6 C36 6 18 12 12 28 C24 18 40 14 64 14" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M10 10 C18 12 28 18 32 32 C18 28 12 18 10 10 Z" fill="#d8b878" fill-opacity="0.22" stroke="#d8b878" stroke-width="1.1" />
+            <path d="M10 10 L26 26" stroke="#d8b878" stroke-width="0.9" stroke-opacity="0.65" />
+          </svg>
+
+          <svg class="corner-ornament corner-br" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path d="M6 72 C6 36 12 18 28 12 C18 24 14 40 14 64" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M72 6 C36 6 18 12 12 28 C24 18 40 14 64 14" stroke="#d8b878" stroke-width="1" stroke-opacity="0.7" />
+            <path d="M10 10 C18 12 28 18 32 32 C18 28 12 18 10 10 Z" fill="#d8b878" fill-opacity="0.22" stroke="#d8b878" stroke-width="1.1" />
+            <path d="M10 10 L26 26" stroke="#d8b878" stroke-width="0.9" stroke-opacity="0.65" />
+          </svg>
+
+          <div class="countdown-content reveal-item">
+            <p class="eyebrow-gold">LIVE COUNTDOWN</p>
+            <h2 class="script-title countdown-title">Counting Down to Our Forever</h2>
+            <p class="countdown-sub">29 DECEMBER 2026 &middot; 11:00 AM &middot; HAYATH AUDITORIUM</p>
+
+            <div class="countdown-grid" role="timer" aria-live="polite">
+              <div class="countdown-unit">
+                <span id="cd-days" class="countdown-number">00</span>
+                <span class="countdown-label">DAYS</span>
+              </div>
+
+              <div class="countdown-sep" aria-hidden="true"></div>
+
+              <div class="countdown-unit">
+                <span id="cd-hours" class="countdown-number">00</span>
+                <span class="countdown-label">HOURS</span>
+              </div>
+
+              <div class="countdown-sep" aria-hidden="true"></div>
+
+              <div class="countdown-unit">
+                <span id="cd-minutes" class="countdown-number">00</span>
+                <span class="countdown-label">MINUTES</span>
+              </div>
+
+              <div class="countdown-sep" aria-hidden="true"></div>
+
+              <div class="countdown-unit">
+                <span id="cd-seconds" class="countdown-number">00</span>
+                <span class="countdown-label">SECONDS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------
+         SECTION 6: BLESSING & FOOTER
+         ------------------------------------------------------- -->
+    <section id="blessing" class="blessing-section dark-burgundy-bg">
+      <canvas class="section-particles" data-particles="gold" aria-hidden="true"></canvas>
+
+      <div class="blessing-inner">
+        <header class="section-header-dark reveal-item">
+          <p class="eyebrow-gold">BLESSING</p>
+          <h2 class="serif-section-title light-ink">A PRAYER FOR OUR JOURNEY</h2>
+          <div class="gold-diamond-divider centered-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <span class="divider-diamond"></span>
+            <span class="divider-line"></span>
+          </div>
+        </header>
+
+        <div class="blessing-card reveal-item">
+          <img
+            src="assets/blessing.jpg"
+            alt="Silk Drape and Ornate Frame with Butterfly"
+            class="blessing-card-bg"
+          />
+
+          <div class="blessing-parchment-overlay">
+            <p class="blessing-arabic" dir="rtl" lang="ar">
+              بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+            </p>
+            <p class="blessing-translation">
+              “May Allah bless you both, shower His blessings upon you, and unite you together in goodness.”
+            </p>
+            <p class="blessing-from">WITH LOVE &amp; PRAYERS FROM BOTH FAMILIES</p>
+          </div>
+        </div>
+
+        <footer class="site-footer reveal-item">
+          <h3 class="script-title footer-names">Salim Ali &amp; Mirfa</h3>
+          <p class="footer-sub">INSHA’ ALLAH &middot; SEE YOU SOON</p>
+          <button type="button" id="reopen-envelope-btn" class="btn-gold-outline footer-reopen-btn">
+            OPEN ENVELOPE AGAIN
+          </button>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast feedback for Calendar Download -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
