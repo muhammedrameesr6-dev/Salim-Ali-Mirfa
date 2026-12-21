@@ -14,6 +14,7 @@
   const heroSection = document.getElementById("hero");
   const addCalendarBtn = document.getElementById("add-calendar-btn");
   const toastEl = document.getElementById("toast");
+  const bgMusic = document.getElementById("bg-music");
 
   const cdDays = document.getElementById("cd-days");
   const cdHours = document.getElementById("cd-hours");
@@ -37,11 +38,36 @@
   }
 
   /* ------------------------------------------------------------------------
-     2. Envelope Open & Reopen Flow
+     2. Background Song & Envelope Open / Reopen Flow
      ------------------------------------------------------------------------ */
+  function startMusic() {
+    if (!bgMusic) return;
+    bgMusic.volume = 0.85;
+    const playPromise = bgMusic.play();
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch(() => {});
+    }
+  }
+
+  function stopMusic() {
+    if (!bgMusic) return;
+    bgMusic.pause();
+    bgMusic.currentTime = 0;
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!bgMusic || !isOpened) return;
+    if (document.hidden) {
+      bgMusic.pause();
+    } else {
+      startMusic();
+    }
+  });
+
   function openInvitation() {
     if (isOpened) return;
     isOpened = true;
+    startMusic();
 
     envelopeOverlay.classList.add("is-opening");
     document.body.classList.remove("envelope-locked");
@@ -55,6 +81,7 @@
 
   function reopenEnvelope() {
     isOpened = false;
+    stopMusic();
     window.scrollTo({ top: 0, behavior: "smooth" });
     heroSection.classList.remove("is-revealed");
     envelopeOverlay.classList.remove("is-opening");
